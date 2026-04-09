@@ -1,0 +1,1 @@
+Reproduces https://issues.apache.org/jira/browse/KAFKA-19839
